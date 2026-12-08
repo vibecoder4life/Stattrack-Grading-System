@@ -1,0 +1,252 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 2359 >>
+stream
+BT
+50 745 Td
+/F2 14 Tf
+(STATTRACK V2 - SAMPLE QUIZ \(12 ITEMS\)) Tj
+0 -15 Td
+/F1 10 Tf
+(Includes Multiple Choice, True/False Cases, and Identification) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PART I: MULTIPLE CHOICE) Tj
+0 -15 Td
+/F1 10 Tf
+(1. What is the arithmetic mean of the dataset: 4, 8, 12, 16, and 20?) Tj
+0 -15 Td
+/F1 10 Tf
+(A. 10) Tj
+0 -15 Td
+/F1 10 Tf
+(B. 12) Tj
+0 -15 Td
+/F1 10 Tf
+(C. 14) Tj
+0 -15 Td
+/F1 10 Tf
+(D. 16) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: B) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(2. What is the median of the ordered numbers: 3, 7, 9, 14, 18, 21, and 25?) Tj
+0 -15 Td
+/F1 10 Tf
+(A. 9) Tj
+0 -15 Td
+/F1 10 Tf
+(B. 14) Tj
+0 -15 Td
+/F1 10 Tf
+(C. 18) Tj
+0 -15 Td
+/F1 10 Tf
+(D. 21) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: B) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(3. Which value represents the mode of: 5, 8, 8, 10, 12, 8, 15, 10?) Tj
+0 -15 Td
+/F1 10 Tf
+(A. 5) Tj
+0 -15 Td
+/F1 10 Tf
+(B. 8) Tj
+0 -15 Td
+/F1 10 Tf
+(C. 10) Tj
+0 -15 Td
+/F1 10 Tf
+(D. 12) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: B) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(4. If a fair six-sided die is rolled once, what is the probability of rolling a number) Tj
+0 -15 Td
+/F1 10 Tf
+(greater than 4?) Tj
+0 -15 Td
+/F1 10 Tf
+(A. 1/6) Tj
+0 -15 Td
+/F1 10 Tf
+(B. 1/3) Tj
+0 -15 Td
+/F1 10 Tf
+(C. 1/2) Tj
+0 -15 Td
+/F1 10 Tf
+(D. 2/3) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: B) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PART II: TRUE OR FALSE \(CASE SCENARIOS\)) Tj
+0 -15 Td
+/F1 10 Tf
+(5. Case 1: A weather station in Davao City records daily temperatures around 31 C,) Tj
+0 -15 Td
+/F1 10 Tf
+(except for one faulty sensor spike of 98 C. True or False: The arithmetic mean is) Tj
+0 -15 Td
+/F1 10 Tf
+(heavily pulled upward by this outlier while the median stays resistant.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: True) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(6. Case 2: A student computes the probability of passing a statistics lab quiz as) Tj
+0 -15 Td
+/F1 10 Tf
+(1.25. True or False: A valid probability value can exceed 1.00 when events overlap.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: False) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(7. Case 3: An instructor adds a bonus of 5 points to every student's raw quiz score.) Tj
+0 -15 Td
+/F1 10 Tf
+(True or False: The sample standard deviation of the class scores remains unchanged.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: True) Tj
+0 -15 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 1281 >>
+stream
+BT
+50 745 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(8. Case 4: In a positively skewed income distribution, a few multi-millionaires raise) Tj
+0 -15 Td
+/F1 10 Tf
+(the right tail. True or False: The median is typically greater than the arithmetic) Tj
+0 -15 Td
+/F1 10 Tf
+(   mean.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: False) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F2 11 Tf
+(PART III: IDENTIFICATION) Tj
+0 -15 Td
+/F1 10 Tf
+(9. Identify the measure of spread equal to the positive square root of the sample) Tj
+0 -15 Td
+/F1 10 Tf
+(   variance.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: Standard deviation|SD) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(10. Identify the difference between the highest and lowest observations in a dataset.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: Range) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(11. Identify the sampling method where every member of the population has an equal) Tj
+0 -15 Td
+/F1 10 Tf
+(chance of selection.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: Simple random sampling|Random sampling) Tj
+0 -15 Td
+/F1 10 Tf
+() Tj
+0 -15 Td
+/F1 10 Tf
+(12. Identify the theorem stating that the distribution of sample means approximates a) Tj
+0 -15 Td
+/F1 10 Tf
+(normal curve as sample size n grows large.) Tj
+0 -15 Td
+/F1 10 Tf
+(Answer: Central Limit Theorem|CLT) Tj
+0 -15 Td
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000218 00000 n 
+0000000320 00000 n 
+0000000456 00000 n 
+0000002866 00000 n 
+0000003002 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+4334
+%%EOF

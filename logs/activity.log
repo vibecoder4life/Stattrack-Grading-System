@@ -1,0 +1,228 @@
+[2026-12-01 16:34:52] user=Sagabaen A., Sr. role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 16:37:08] user=Sagabaen A., Sr. role=instructor ip=::1 action=assessment_created | id=2 title=QUIZ #1
+[2026-12-01 16:37:56] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:38:35] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:39:10] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:39:40] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:40:15] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:40:40] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:40:55] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:41:25] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:41:49] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:42:10] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:42:44] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=2
+[2026-12-01 16:43:07] user=Sagabaen A., Sr. role=instructor ip=::1 action=logout
+[2026-12-01 16:43:14] user=Jasper Onas Lim role=student ip=::1 action=login | portal=student
+[2026-12-01 16:44:22] user=Jasper Onas Lim role=student ip=::1 action=exam_submitted | assessment=2 score=9/10
+[2026-12-01 16:48:09] user=Jasper Onas Lim role=student ip=::1 action=logout
+[2026-12-01 16:48:16] user=Sagabaen A., Sr. role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 16:48:44] user=Sagabaen A., Sr. role=instructor ip=::1 action=score_updated | score_id=4 new=9/10
+[2026-12-01 16:49:46] user=Sagabaen A., Sr. role=instructor ip=::1 action=assessment_created | id=3 title=test
+[2026-12-01 16:50:04] user=Sagabaen A., Sr. role=instructor ip=::1 action=assessment_updated | id=3
+[2026-12-01 16:58:14] user=Sagabaen A., Sr. role=instructor ip=::1 action=assessment_created | id=7 title=quiz 1
+[2026-12-01 16:58:24] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:58:37] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:58:42] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:58:47] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:58:50] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:58:54] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:58:57] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:59:02] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:59:06] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:59:10] user=Sagabaen A., Sr. role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 16:59:28] user=Sagabaen A., Sr. role=instructor ip=::1 action=logout
+[2026-12-01 16:59:32] user=guest role=- ip=::1 action=login_failed | username=Jasper Onas Lim portal=instructor
+[2026-12-01 16:59:36] user=guest role=- ip=::1 action=login_failed | username=Jasper Onas Lim portal=student
+[2026-12-01 16:59:43] user=guest role=- ip=::1 action=login_failed | username=Jasper Onas Lim portal=student
+[2026-12-01 17:01:50] user=guest role=- ip=::1 action=register | new student account: Jasper_Onas_Lim_067
+[2026-12-01 17:02:19] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 17:02:58] user=Jasper_Onas_Lim_067 role=student ip=::1 action=exam_submitted | assessment=7 score=9/10
+[2026-12-01 17:03:14] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 17:03:17] user=guest role=- ip=::1 action=login_failed | username=Sagabaen A., Sr. portal=instructor
+[2026-12-01 17:17:26] user=guest role=- ip=::1 action=register | new instructor account: Sr_Sagabaen_A
+[2026-12-01 17:17:32] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 17:18:11] user=Sr_Sagabaen_A role=instructor ip=::1 action=assessment_created | id=8 title=1
+[2026-12-01 17:18:15] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:18] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:22] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:24] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:28] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:31] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:34] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:37] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:41] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:18:44] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:19:01] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 17:19:05] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 17:20:25] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 17:20:28] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 17:20:36] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:39] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:42] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:45] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:48] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:51] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:55] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:20:57] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:21:00] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:21:03] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=8
+[2026-12-01 17:21:17] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 17:21:20] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 17:21:35] user=Jasper_Onas_Lim_067 role=student ip=::1 action=exam_submitted | assessment=8 score=10/10
+[2026-12-01 17:21:55] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 17:21:59] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 17:25:44] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 17:32:20] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 17:33:38] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 17:38:52] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 17:42:34] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 17:51:58] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 17:52:02] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 17:52:40] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 17:53:19] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 17:53:27] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 17:55:16] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 17:55:23] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 17:56:03] user=Sr_Sagabaen_A role=instructor ip=::1 action=assessment_created | id=9 title=quiz 2
+[2026-12-01 17:56:08] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:12] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:16] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:19] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:22] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:25] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:28] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:32] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:35] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:38] user=Sr_Sagabaen_A role=instructor ip=::1 action=question_saved | assessment=9
+[2026-12-01 17:56:49] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 17:56:57] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 18:00:31] user=Jasper_Onas_Lim_067 role=student ip=::1 action=exam_submitted | assessment=9 score=10/10
+[2026-12-01 18:00:42] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 18:00:46] user=Sr_Sagabaen_A role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 18:06:54] user=Sr_Sagabaen_A role=instructor ip=::1 action=logout
+[2026-12-01 18:07:00] user=guest role=- ip=::1 action=login_failed | username=Jasper_Onas_Lim_067 portal=instructor
+[2026-12-01 18:07:05] user=Jasper_Onas_Lim_067 role=student ip=::1 action=login | portal=student
+[2026-12-01 18:07:54] user=Jasper_Onas_Lim_067 role=student ip=::1 action=logout
+[2026-12-01 23:02:23] user=guest role=- ip=::1 action=register | new instructor account: Ms_Baby05
+[2026-12-01 23:02:48] user=Ms_Baby05 role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 23:03:52] user=Ms_Baby05 role=instructor ip=::1 action=logout
+[2026-12-01 23:07:25] user=guest role=- ip=::1 action=register | new student account: Seaji_08
+[2026-12-01 23:07:36] user=Seaji_08 role=student ip=::1 action=login | portal=student
+[2026-12-01 23:16:13] user=Seaji_08 role=student ip=::1 action=logout
+[2026-12-01 23:18:04] user=guest role=- ip=::1 action=login_failed | username=Aeyuu Avenido portal=instructor
+[2026-12-01 23:18:58] user=guest role=- ip=::1 action=login_failed | username=Aeyuu Avenido portal=instructor
+[2026-12-01 23:19:09] user=guest role=- ip=::1 action=login_failed | username=Aeyuu Avenido portal=instructor
+[2026-12-01 23:19:17] user=guest role=- ip=::1 action=login_failed | username=Aeyuu Avenido portal=instructor
+[2026-12-01 23:26:45] user=guest role=- ip=::1 action=register | new instructor account: Ms_Baby05
+[2026-12-01 23:26:54] user=Ms_Baby05 role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 23:28:07] user=Ms_Baby05 role=instructor ip=::1 action=logout
+[2026-12-01 23:28:16] user=Ms_Baby05 role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 23:29:23] user=Ms_Baby05 role=instructor ip=::1 action=assessment_created | id=7 title=BAWAL MA BAGSAK KY SUMBAGON
+[2026-12-01 23:31:08] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:31:58] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:32:59] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:33:31] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:34:17] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:35:05] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:35:42] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:36:06] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:36:28] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:36:48] user=Ms_Baby05 role=instructor ip=::1 action=question_saved | assessment=7
+[2026-12-01 23:37:34] user=Ms_Baby05 role=instructor ip=::1 action=logout
+[2026-12-01 23:37:40] user=Seaji_08 role=student ip=::1 action=login | portal=student
+[2026-12-01 23:41:07] user=Seaji_08 role=student ip=::1 action=exam_submitted | assessment=7 score=10/10
+[2026-12-01 23:41:26] user=Seaji_08 role=student ip=::1 action=logout
+[2026-12-01 23:41:34] user=Ms_Baby05 role=instructor ip=::1 action=login | portal=instructor
+[2026-12-01 23:45:50] user=Ms_Baby05 role=instructor ip=::1 action=logout
+[2026-12-04 13:48:05] user=Ms_Baby05 role=instructor ip=::1 action=login | portal=instructor
+[2026-12-04 15:43:49] user=guest role=- ip=::1 action=login_failed | username=Seaji_Kisaki08 portal=instructor
+[2026-12-04 16:11:44] user=guest role=- ip=::1 action=register | new instructor account: Seaji_08
+[2026-12-04 16:11:44] user=guest role=- ip=::1 action=instructor_verification_sent | email=seajikisaki.avenido@gmail.com url=http://localhost/stattrack_v2/pages/verify_email.php?token=a2f6daddde6ffdcff6c1ae9a09fdd5e0ab73d15c930fcb19a0748e23265f8a0f
+[2026-12-04 16:12:46] user=guest role=- ip=::1 action=email_verified | username=Seaji_08
+[2026-12-04 16:15:55] user=guest role=- ip=::1 action=login_failed | username=Seaji_Kisaki08 portal=instructor
+[2026-12-04 16:16:09] user=guest role=- ip=::1 action=login_failed | username=Seaji_Kisaki08 portal=instructor
+[2026-12-04 16:19:16] user=guest role=- ip=::1 action=login_failed | username=Seaji_Kisaki08 portal=instructor
+[2026-12-04 16:20:53] user=guest role=- ip=::1 action=register | new instructor account: Seaji_Kisaki08
+[2026-12-04 16:20:53] user=guest role=- ip=::1 action=instructor_verification_sent | email=seajikisaki.avenido@gmail.com url=http://localhost/stattrack_v2/pages/verify_email.php?token=c4c5bfc9265e80ce1813d576410cf8f0ec09b3111c66c245ff8ba857cf48129a
+[2026-12-04 16:27:38] user=guest role=- ip=::1 action=email_verified | username=Seaji_Kisaki08
+[2026-12-04 16:38:49] user=Seaji_Kisaki08 role=instructor ip=::1 action=login | portal=instructor
+[2026-12-04 18:53:40] user=Seaji_Kisaki08 role=instructor ip=::1 action=assessment_deleted | id=7
+[2026-12-04 18:55:54] user=Seaji_Kisaki08 role=instructor ip=::1 action=assessment_updated | id=8
+[2026-12-04 18:56:12] user=Seaji_Kisaki08 role=instructor ip=::1 action=assessment_updated | id=8
+[2026-12-04 19:05:46] user=Seaji_Kisaki08 role=instructor ip=::1 action=assessment_updated | id=8
+[2026-12-04 19:06:10] user=Seaji_Kisaki08 role=instructor ip=::1 action=assessment_updated | id=8
+[2026-12-04 19:41:44] user=Seaji_Kisaki08 role=instructor ip=::1 action=logout
+[2026-12-07 17:50:49] user=guest role=- ip=::1 action=register | new instructor account: lloydicute
+[2026-12-07 17:50:49] user=guest role=- ip=::1 action=instructor_verification_sent | email=peroyjohnlloyd@gmail.com url=http://localhost/stattrack_v2/pages/verify_email.php?token=dae79e0e45e3835d43afa26d1c6a917b4cbb8a703dd1b67f91fb3daa96cb3bbb
+[2026-12-07 17:52:14] user=guest role=- ip=::1 action=email_verified | username=lloydicute
+[2026-12-07 17:52:35] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 18:49:26] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 18:50:26] user=guest role=- ip=::1 action=register | new student account: LOISA
+[2026-12-07 18:50:39] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 18:50:51] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 18:51:12] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 18:52:00] user=lloydicute role=instructor ip=::1 action=assessment_updated | id=7
+[2026-12-07 18:52:01] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 18:52:08] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 18:52:22] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 18:52:37] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 18:54:22] user=lloydicute role=instructor ip=::1 action=assessment_deleted | id=7
+[2026-12-07 19:02:41] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 19:02:48] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 19:03:40] user=LOISA role=student ip=::1 action=exam_submitted | assessment=8 score=4/10
+[2026-12-07 19:05:18] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 19:05:26] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 19:05:33] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 19:05:38] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 19:20:38] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 19:21:01] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 19:24:13] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 19:24:26] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 19:24:33] user=LOISA role=student ip=::1 action=exam_unlocked | assessment=9
+[2026-12-07 19:25:54] user=LOISA role=student ip=::1 action=exam_submitted | assessment=9 score=17/60
+[2026-12-07 19:26:24] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 19:26:33] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:26:38] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:26:43] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:26:58] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:27:04] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:27:20] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:27:31] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:28:10] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 19:28:20] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 19:29:21] user=lloydicute role=instructor ip=::1 action=final_grades_saved | rows=1
+[2026-12-07 19:30:29] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 19:30:38] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 19:30:46] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 19:30:58] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 19:31:12] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 19:31:32] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 19:31:48] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 19:32:19] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 19:32:30] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 19:37:10] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 20:01:51] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 20:02:54] user=lloydicute role=instructor ip=::1 action=final_grades_recalculated | weights=40/60
+[2026-12-07 20:11:26] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 20:11:33] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 20:11:37] user=guest role=- ip=::1 action=login_failed | username=LOISA portal=instructor
+[2026-12-07 20:11:50] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 20:12:10] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 20:12:16] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 20:39:00] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 20:39:08] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 20:48:28] user=LOISA role=student ip=::1 action=logout
+[2026-12-07 20:48:39] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 20:53:05] user=lloydicute role=instructor ip=::1 action=final_grades_recalculated | weights=40/60
+[2026-12-07 20:53:11] user=lloydicute role=instructor ip=::1 action=final_grades_recalculated | weights=40/60
+[2026-12-07 20:56:25] user=lloydicute role=instructor ip=::1 action=csv_export | 2 rows
+[2026-12-07 20:57:36] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 21:03:41] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 21:03:48] user=guest role=- ip=::1 action=login_failed | username=lloydicute portal=instructor
+[2026-12-07 21:03:58] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-07 21:04:03] user=lloydicute role=instructor ip=::1 action=logout
+[2026-12-07 21:04:18] user=LOISA role=student ip=::1 action=login | portal=student
+[2026-12-07 21:04:30] user=LOISA role=student ip=::1 action=logout
+[2026-12-08 15:56:23] user=lloydicute role=instructor ip=::1 action=login | portal=instructor
+[2026-12-08 15:57:59] user=lloydicute role=instructor ip=::1 action=final_grades_recalculated | weights=40/60
+[2026-12-08 15:58:16] user=lloydicute role=instructor ip=::1 action=final_grades_saved | rows=1

@@ -1,0 +1,52 @@
+[2026-12-01 16:56:19] Database connection failed: SQLSTATE[HY000] [1049] Unknown database 'stattrack_db'
+[2026-12-01 22:57:26] Database connection failed: SQLSTATE[HY000] [1045] Access denied for user 'root'@'localhost' (using password: NO)
+[2026-12-01 22:59:48] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for port=3307 failed: No such host is known. 
+[2026-12-01 22:59:52] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for port=3307 failed: No such host is known. 
+[2026-12-01 23:00:45] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for port=3307 failed: No such host is known. 
+[2026-12-01 23:01:37] Database connection failed: SQLSTATE[HY000] [2002] php_network_getaddresses: getaddrinfo for port=3307 failed: No such host is known. 
+[2026-12-07 19:49:04] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:05] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:21] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:22] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:22] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:24] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:26] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:26] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:26] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:26] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:27] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:28] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:28] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:30] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:31] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:40] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:40] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:51] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:52] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:53] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:53] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:53] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:54] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:54] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:54] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:54] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:54] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:54] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:55] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:55] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:55] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:55] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:55] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:55] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:56] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:56] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:56] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:56] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:56] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:56] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:57] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:57] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:57] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:57] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:58] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
+[2026-12-07 19:49:59] Uncaught ParseError: syntax error, unexpected end of file, expecting "elseif" or "else" or "endif" in C:\xampp\htdocs\stattrack_v2\includes\header.php:64
