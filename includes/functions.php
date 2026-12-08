@@ -14,6 +14,9 @@ function logSystemError(string $message): void
 {
     $line = '[' . date('Y-m-d H:i:s') . '] ' . str_replace(["\r", "\n"], ' ', $message) . PHP_EOL;
     @file_put_contents(LOG_DIR . '/error.log', $line, FILE_APPEND | LOCK_EX);
+    if (getenv('RAILWAY_ENVIRONMENT') !== false || getenv('PORT') !== false) {
+        @error_log('[stattrack] ' . trim($line), 4);
+    }
 }
 
 /** Write an audit entry (login, create, delete...) to logs/activity.log. */
