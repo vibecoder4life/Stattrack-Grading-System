@@ -6,9 +6,32 @@
 
 date_default_timezone_set('Asia/Manila');
 
-// Set APP_BASE_URL to "/" on Railway, or keep the XAMPP subfolder default.
+// Auto-detect BASE_URL from DOCUMENT_ROOT ("" on Railway, "/stattrack_v2" on XAMPP),
+// or override explicitly with the APP_BASE_URL environment variable (e.g. "/").
 $appBaseUrl = getenv('APP_BASE_URL');
-define('BASE_URL', $appBaseUrl === false ? '/stattrack_v2' : rtrim($appBaseUrl, '/'));
+if ($appBaseUrl !== false) {
+    $detectedBaseUrl = rtrim(trim($appBaseUrl), '/');
+} else {
+    $detectedBaseUrl = '';
+    $docRoot = isset($_SERVER['DOCUMENT_ROOT']) ? realpath($_SERVER['DOCUMENT_ROOT']) : false;
+    $appRoot = realpath(dirname(__DIR__));
+    if ($docRoot !== false && $appRoot !== false) {
+        $normDoc = rtrim(str_replace('\\', '/', $docRoot), '/');
+        $normApp = rtrim(str_replace('\\', '/', $appRoot), '/');
+        $isWin   = (DIRECTORY_SEPARATOR === '\\');
+        $cmpDoc  = $isWin ? strtolower($normDoc) : $normDoc;
+        $cmpApp  = $isWin ? strtolower($normApp) : $normApp;
+        if ($cmpApp === $cmpDoc) {
+            $detectedBaseUrl = '';
+        } elseif (strpos($cmpApp, $cmpDoc . '/') === 0) {
+            $detectedBaseUrl = substr($normApp, strlen($normDoc));
+        }
+    } elseif (PHP_SAPI !== 'cli' && getenv('RAILWAY_ENVIRONMENT') === false && getenv('PORT') === false) {
+        $detectedBaseUrl = '/stattrack_v2';
+    }
+}
+define('BASE_URL', $detectedBaseUrl);
+unset($appBaseUrl, $detectedBaseUrl, $docRoot, $appRoot, $normDoc, $normApp, $isWin, $cmpDoc, $cmpApp);
 
 // Folder for the error log and the activity log (file handling).
 define('LOG_DIR', dirname(__DIR__) . '/logs');

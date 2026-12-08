@@ -30,13 +30,15 @@ from the Dockerfile.
    **Deploy from GitHub repo**, then select the repository.
 2. In that Railway project, add a **MySQL** service and wait until it is running.
 3. Import the schema into the new, empty Railway database. Use the MySQL service's
-   public host and TCP proxy port with a MySQL client (for example MySQL Workbench).
-   In `database/stattrack.sql`, replace its initial `CREATE DATABASE` and `USE`
-   statements with `USE <MYSQLDATABASE>;`, using the database name shown by Railway,
-   then run the script against that database. **This seed script drops/recreates
-   the app tables and adds demo accounts; only run it against a new, empty database.**
+   public host and TCP proxy port with a MySQL client (for example MySQL Workbench),
+   select Railway's `MYSQLDATABASE` (usually `railway`), and run
+   `database/stattrack_railway.sql` (which omits `CREATE DATABASE` / `USE stattrack_db`).
+   **This seed script drops/recreates the app tables and adds demo accounts; only run
+   it against a new, empty database.**
 4. In the web service's **Variables**, add these values using Railway's reference
-   variables from the MySQL service:
+   variables from the MySQL service (alternatively, `config/database.php` also
+   recognizes Railway's native `MYSQLHOST`/`MYSQLPORT`/`MYSQLDATABASE`/`MYSQLUSER`/`MYSQLPASSWORD`
+   or `MYSQL_URL`, and `config/app.php` auto-detects `/` when `APP_BASE_URL` is omitted):
 
    | App variable | Railway MySQL reference |
    |---|---|

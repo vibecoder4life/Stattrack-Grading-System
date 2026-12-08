@@ -7,17 +7,49 @@
 require_once __DIR__ . '/app.php';
 require_once __DIR__ . '/../includes/functions.php';
 
-$dbHost = getenv('DB_HOST');
-$dbPort = getenv('DB_PORT');
-$dbName = getenv('DB_NAME');
-$dbUser = getenv('DB_USER');
-$dbPass = getenv('DB_PASS');
+// Supports custom DB_* vars, Railway's native MYSQL* vars, MYSQL_URL / DATABASE_URL,
+// and falls back to local XAMPP defaults when none are set.
+$envFirst = static function (array $keys): ?string {
+    foreach ($keys as $key) {
+        $val = getenv($key);
+        if ($val !== false && $val !== '') {
+            return $val;
+        }
+    }
+    return null;
+};
 
-define('DB_HOST', $dbHost !== false && $dbHost !== '' ? $dbHost : 'localhost');
-define('DB_PORT', $dbPort !== false && $dbPort !== '' ? $dbPort : '3306');
-define('DB_NAME', $dbName !== false && $dbName !== '' ? $dbName : 'stattrack_db');
-define('DB_USER', $dbUser !== false && $dbUser !== '' ? $dbUser : 'root');
-define('DB_PASS', $dbPass !== false ? $dbPass : '');
+$urlParts = [];
+$dbUrl = $envFirst(['DB_URL', 'MYSQL_URL', 'DATABASE_URL']);
+if ($dbUrl !== null) {
+    $parsed = parse_url($dbUrl);
+    if (is_array($parsed)) {
+        $pathDb = isset($parsed['path']) ? ltrim($parsed['path'], '/') : '';
+        $urlParts = [
+            'host' => $parsed['host'] ?? null,
+            'port' => isset($parsed['port']) ? (string)$parsed['port'] : null,
+            'name' => $pathDb !== '' ? $pathDb : null,
+            'user' => isset($parsed['user']) ? rawurldecode($parsed['user']) : null,
+            'pass' => isset($parsed['pass']) ? rawurldecode($parsed['pass']) : null,
+        ];
+    }
+}
+
+$dbPassRaw = getenv('DB_PASS');
+if ($dbPassRaw === false) {
+    $dbPassRaw = getenv('MYSQLPASSWORD');
+}
+if ($dbPassRaw === false && isset($urlParts['pass']) && $urlParts['pass'] !== null) {
+    $dbPassRaw = $urlParts['pass'];
+}
+
+define('DB_HOST', $envFirst(['DB_HOST', 'MYSQLHOST']) ?? ($urlParts['host'] ?? 'localhost'));
+define('DB_PORT', $envFirst(['DB_PORT', 'MYSQLPORT']) ?? ($urlParts['port'] ?? '3306'));
+define('DB_NAME', $envFirst(['DB_NAME', 'MYSQLDATABASE']) ?? ($urlParts['name'] ?? 'stattrack_db'));
+define('DB_USER', $envFirst(['DB_USER', 'MYSQLUSER']) ?? ($urlParts['user'] ?? 'root'));
+define('DB_PASS', $dbPassRaw !== false ? $dbPassRaw : '');
+
+unset($envFirst, $urlParts, $dbUrl, $parsed, $pathDb, $dbPassRaw);
 
 /**
  * Return the shared PDO connection (created once per request).

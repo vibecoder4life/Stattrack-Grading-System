@@ -15,10 +15,12 @@ registerErrorHandlers();
 if (session_status() === PHP_SESSION_NONE) {
     ini_set('session.use_strict_mode', '1');   // reject session IDs the server did not create
     ini_set('session.use_only_cookies', '1');  // never accept the session ID from the URL
+    $isHttps = (!empty($_SERVER['HTTPS']) && strtolower((string)$_SERVER['HTTPS']) !== 'off')
+        || (strtolower((string)($_SERVER['HTTP_X_FORWARDED_PROTO'] ?? '')) === 'https');
     session_set_cookie_params([
         'lifetime' => 0,                       // ends when the browser closes
         'path'     => '/',
-        'secure'   => !empty($_SERVER['HTTPS']),
+        'secure'   => $isHttps,
         'httponly' => true,                    // JavaScript cannot read the cookie
         'samesite' => 'Lax',
     ]);
