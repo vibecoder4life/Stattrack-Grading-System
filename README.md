@@ -17,8 +17,51 @@ round-trip import/export, and monitor results on pie graphs.
 2. Open the **XAMPP Control Panel** and start **Apache** and **MySQL**.
 3. Open `http://localhost/phpmyadmin` → **Import** tab → choose `database/stattrack.sql` → **Go**.
    *(If upgrading an existing database without losing data, import `database/upgrade_existing.sql` instead.)*
-4. If your MySQL runs on a different port or password, edit `config/database.php` (currently configured for port `3307`).
+4. If your MySQL runs on a different port or password, set the database values in `config/database.php` or use the `DB_HOST`, `DB_PORT`, `DB_NAME`, `DB_USER`, and `DB_PASS` environment variables (the defaults use local MySQL on port `3306`).
 5. Open `http://localhost/stattrack_v2/`.
+
+## Deploy to Railway
+
+This app has no Composer dependencies or `composer.json`; the `Dockerfile` supplies
+PHP 8.2, Apache, and the required `pdo_mysql` extension. Railway builds and runs it
+from the Dockerfile.
+
+1. Push this project to a GitHub repository. In Railway, create a project and choose
+   **Deploy from GitHub repo**, then select the repository.
+2. In that Railway project, add a **MySQL** service and wait until it is running.
+3. Import the schema into the new, empty Railway database. Use the MySQL service's
+   public host and TCP proxy port with a MySQL client (for example MySQL Workbench).
+   In `database/stattrack.sql`, replace its initial `CREATE DATABASE` and `USE`
+   statements with `USE <MYSQLDATABASE>;`, using the database name shown by Railway,
+   then run the script against that database. **This seed script drops/recreates
+   the app tables and adds demo accounts; only run it against a new, empty database.**
+4. In the web service's **Variables**, add these values using Railway's reference
+   variables from the MySQL service:
+
+   | App variable | Railway MySQL reference |
+   |---|---|
+   | `DB_HOST` | `${{MySQL.MYSQLHOST}}` |
+   | `DB_PORT` | `${{MySQL.MYSQLPORT}}` |
+   | `DB_NAME` | `${{MySQL.MYSQLDATABASE}}` |
+   | `DB_USER` | `${{MySQL.MYSQLUSER}}` |
+   | `DB_PASS` | `${{MySQL.MYSQLPASSWORD}}` |
+   | `APP_BASE_URL` | `/` |
+
+   Replace `MySQL` in those references if your database service has a different
+   name. Do not put database credentials in source code.
+5. Add a Railway **Volume** to the web service mounted at
+   `/var/www/html/uploads`. Uploaded assessment attachments and student submissions
+   are stored there; without a volume, they can be lost when Railway replaces the
+   container.
+6. Redeploy the web service, open **Settings → Networking**, and generate a public
+   domain. Open it and test registration/login, uploads, and database-backed pages.
+
+Before using this with real accounts, remove or change the demo users/passwords in
+the seed data and set a private `INSTRUCTOR_ACCESS_CODE` in `config/app.php`. The
+current app calls PHP `mail()` for instructor verification; Railway does not
+automatically provide SMTP, so configure an email provider before relying on
+verification emails. `database/upgrade_existing.sql` is for the existing schema,
+not a fresh Railway database.
 
 ## Default accounts (for testing)
 

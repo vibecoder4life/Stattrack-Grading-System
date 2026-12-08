@@ -6,8 +6,9 @@
 
 date_default_timezone_set('Asia/Manila');
 
-// URL path of the project folder under htdocs (change if you rename the folder).
-define('BASE_URL', '/stattrack_v2');
+// Set APP_BASE_URL to "/" on Railway, or keep the XAMPP subfolder default.
+$appBaseUrl = getenv('APP_BASE_URL');
+define('BASE_URL', $appBaseUrl === false ? '/stattrack_v2' : rtrim($appBaseUrl, '/'));
 
 // Folder for the error log and the activity log (file handling).
 define('LOG_DIR', dirname(__DIR__) . '/logs');
